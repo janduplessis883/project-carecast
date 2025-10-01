@@ -1,0 +1,8 @@
+pandas
+numpy
+requests
+seaborn
+matplotlib
+jan883-eda
+scikit-learn
+notebook
