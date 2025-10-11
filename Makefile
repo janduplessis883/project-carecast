@@ -13,7 +13,10 @@ clean:
 all: install clean
 
 data:
-	@python carecast/data.py
+	@python carecast/ml_functions/preprocess.py
+
+spine:
+	@python carecast/ml_functions/build_ts.py
 
 test:
 	@pytest -v tests
